@@ -1,21 +1,22 @@
 {
   "name": "shader-preview",
-  "displayName": "shader-preview",
-  "description": "GLSL shader preview for VS Code",
+  "publisher": "timkuessner",
+  "displayName": "Shader Preview",
+  "description": "Live GLSL shader editor and preview for VS Code",
   "version": "0.0.1",
   "engines": {
-    "vscode": "^1.150.0"
+    "vscode": "^1.105.0"
   },
   "categories": [
-    "Other"
+    "Visualization"
   ],
   "activationEvents": [],
   "main": "./out/extension.js",
   "contributes": {
     "commands": [
       {
-        "command": "shader-preview.helloWorld",
-        "title": "Hello World"
+        "command": "shader-preview.openPreview",
+        "title": "Shader Preview: Open Preview"
       }
     ]
   },
