@@ -3,6 +3,10 @@
   "publisher": "timkuessner",
   "displayName": "Shader Preview",
   "description": "Live GLSL shader editor and preview for VS Code",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/timkuessner/shader-preview.git"
+  },
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.74.0"
